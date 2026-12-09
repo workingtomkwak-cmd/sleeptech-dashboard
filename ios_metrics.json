@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:48:47Z",
+ "generatedAt": "2026-12-09T04:56:51Z",
  "status": "ok",
  "notes": [],
  "reports": [
@@ -199,14 +199,11 @@
   "iBeacon Stop Monitoring for Region Usage"
  ],
  "daily": {
-  "2026-10-31": {
-   "impressionsTotal": 2
-  },
   "2026-11-01": {
-   "impressionsTotal": 10
+   "impressionsTotal": 5
   },
   "2026-11-02": {
-   "impressionsTotal": 6
+   "impressionsTotal": 4
   },
   "2026-11-03": {
    "impressionsTotal": 15
@@ -313,10 +310,13 @@
    "impressionsTotal": 3
   },
   "2026-12-05": {
-   "impressionsTotal": 2
+   "impressionsTotal": 3
   },
   "2026-12-06": {
-   "impressionsTotal": 3
+   "impressionsTotal": 6
+  },
+  "2026-12-07": {
+   "impressionsTotal": 2
   }
  }
 }
